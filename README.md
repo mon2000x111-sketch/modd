@@ -1,4 +1,4 @@
-[![Travis Build Status](https://travis-ci.org/cortesi/modd.svg?branch=master)](https://travis-ci.org/cortesi/modd)
+ [![Travis Build Status](https://travis-ci.org/cortesi/modd.svg?branch=master)](https://travis-ci.org/cortesi/modd)
 
 
 Modd is a developer tool that triggers commands and manages daemons in response
